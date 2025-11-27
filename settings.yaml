@@ -1,0 +1,10 @@
+system:
+  ip: 0.0.0.0
+  port: 8080
+  env: dev
+  gin_mode: release
+aws:
+  region: ap-southeast-3
+  access_key_id: ""
+  secret_access_key: ""
+  bucket_name: "kitar-signature"
